@@ -4,14 +4,12 @@ from tkinter import filedialog, messagebox, colorchooser
 from PIL import Image, ImageTk
 import os
 
-# ---------------- Global Variables ---------------- #
 fill_color = "black"
 qr_size = 10
 history_file = "qr_history.txt"
 current_qr_image = None
 logo_path = ""
 
-# ---------------- Functions ---------------- #
 
 def choose_color():
     global fill_color
